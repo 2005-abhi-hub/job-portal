@@ -1,0 +1,136 @@
+.job-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+.job-card:hover {
+  border-color: var(--accent);
+  box-shadow: 0 4px 24px rgba(79, 142, 247, 0.08);
+  transform: translateY(-2px);
+}
+
+.job-card.featured {
+  border-color: rgba(245, 158, 11, 0.3);
+  background: linear-gradient(135deg, var(--bg-card) 0%, rgba(245, 158, 11, 0.03) 100%);
+}
+
+.featured-badge {
+  position: absolute;
+  top: 0; right: 0;
+  background: var(--amber-bg);
+  color: var(--amber);
+  font-size: 0.7rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-bottom-left-radius: var(--radius-sm);
+  letter-spacing: 0.02em;
+}
+
+.job-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.company-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--accent);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.company-avatar img { width: 100%; height: 100%; object-fit: cover; }
+
+.job-meta { flex: 1; min-width: 0; }
+
+.job-title {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.job-title a { color: var(--text-primary); transition: color 0.2s; }
+.job-title a:hover { color: var(--accent); }
+
+.job-company { font-size: 0.85rem; color: var(--text-secondary); }
+
+.save-btn {
+  background: none;
+  border: none;
+  font-size: 1.3rem;
+  color: var(--text-muted);
+  transition: color 0.2s, transform 0.2s;
+  padding: 4px;
+  line-height: 1;
+}
+.save-btn:hover { color: var(--red); transform: scale(1.2); }
+.save-btn.saved { color: var(--red); }
+
+.job-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.job-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+
+.skill-tag {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.74rem;
+  padding: 3px 10px;
+  border-radius: 100px;
+}
+.skill-tag.muted { color: var(--text-muted); }
+
+.job-card-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: 14px;
+  margin-top: 4px;
+}
+
+.job-info-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.82rem;
+}
+
+.salary { color: var(--green); font-weight: 500; }
+.posted-time { color: var(--text-muted); }
+
+.job-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.applicants-count { font-size: 0.78rem; color: var(--text-muted); }
